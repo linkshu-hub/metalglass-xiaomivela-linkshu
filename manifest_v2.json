@@ -1,0 +1,45 @@
+{
+  "item": {
+    "id": "pastel-glass",
+    "restype": "res_pack",
+    "name": "渐变柔光玻璃",
+    "description": "完全免费适配小米手环10-11的普通与nfc版本\n柔光渐变玻璃材质不烧心\n为免费的corona加点免费资源\n如果喜欢的话就分享给朋友吧！",
+    "preview": [
+      "media/封面_图标包.png",
+      "media/预览_手环10.png",
+      "media/预览_手环11.png"
+    ],
+    "icon": "media/图标_上传用.png",
+    "cover": "media/封面_图标包_小图.png",
+    "author": [
+      {
+        "name": "linkshu",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/googleicons-band10.crpack",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/googleicons-band10-nfc.crpack",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/googleicons-band11.crpack",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/googleicons-band11-nfc.crpack",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
