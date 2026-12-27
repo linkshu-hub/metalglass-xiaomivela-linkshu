@@ -5,8 +5,8 @@
     "name": "渐变柔光玻璃",
     "description": "使用前请下载canopus和corona模块\n完全免费且适配小米手环10-11的全系列以及9pro到10pro\n柔光渐变玻璃材质\n喜欢打个五星吧",
     "preview": [
-      "media/预览_手环10.png",
-      "media/预览_手环11.png"
+      "media/预览_手环10.webp",
+      "media/预览_手环11.webp"
     ],
     "icon": "media/图标_上传用.png",
     "cover": "media/封面_图标包.jpg",
@@ -20,34 +20,34 @@
   "links": [],
   "downloads": {
     "xmb10nfc": {
-      "version": "1.0.1",
+      "version": "3",
       "file_name": "downloads/pastelglass-band10-nfc.crpack",
-      "versionCode": 2
+      "versionCode": 3
     },
     "xmb10": {
-      "version": "1.0.1",
+      "version": "3",
       "file_name": "downloads/pastelglass-band10.crpack",
-      "versionCode": 2
+      "versionCode": 3
     },
     "xmb11": {
-      "version": "1.0.1",
+      "version": "3",
       "file_name": "downloads/pastelglass-band11.crpack",
-      "versionCode": 2
+      "versionCode": 3
     },
     "xmb11nfc": {
-      "version": "1.0.1",
+      "version": "3",
       "file_name": "downloads/pastelglass-band11-nfc.crpack",
-      "versionCode": 2
+      "versionCode": 3
     },
     "xmb10p": {
-      "version": "1.0.1",
+      "version": "3",
       "file_name": "downloads/pastelglass-band10pro.crpack",
-      "versionCode": 2
+      "versionCode": 3
     },
     "xmb9p": {
-      "version": "1.0.1",
+      "version": "3",
       "file_name": "downloads/pastelglass-band9pro.crpack",
-      "versionCode": 2
+      "versionCode": 3
     }
   },
   "ext": {
