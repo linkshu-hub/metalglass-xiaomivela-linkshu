@@ -3,8 +3,9 @@
     "id": "pastel-glass",
     "restype": "res_pack",
     "name": "渐变柔光玻璃",
-    "description": "使用前请下载canopus和corona模块\n完全免费且适配小米手环10-11的全系列以及9pro到10pro\n柔光渐变玻璃材质\n喜欢打个五星吧",
+    "description": "不会用请上网查！！！\n不会用请上网查！！！\n不会用请上网查！！！\n请有一定的基础在使用此资源，作者为爱发电不收一分钱不要说用不了有bug也不要来骂我本来就是为爱发电质量问题要有机会才可以修复！！！\n使用前请下载canopus和corona模块\n完全免费且适配小米手环10-11的全系列以及9pro到10pro\n柔光渐变玻璃材质\n喜欢打个五星吧",
     "preview": [
+      "media/封面_图标包.jpg",
       "media/预览_手环10.webp",
       "media/预览_手环11.webp"
     ],
@@ -20,37 +21,42 @@
   "links": [],
   "downloads": {
     "xmb10nfc": {
-      "version": "3",
+      "version": "1.0.1",
       "file_name": "downloads/pastelglass-band10-nfc.crpack",
-      "versionCode": 3
+      "versionCode": 4
     },
     "xmb10": {
-      "version": "3",
+      "version": "1.0.1",
       "file_name": "downloads/pastelglass-band10.crpack",
-      "versionCode": 3
+      "versionCode": 4
     },
     "xmb11": {
-      "version": "3",
+      "version": "1.0.1",
       "file_name": "downloads/pastelglass-band11.crpack",
-      "versionCode": 3
+      "versionCode": 4
     },
     "xmb11nfc": {
-      "version": "3",
+      "version": "1.0.1",
       "file_name": "downloads/pastelglass-band11-nfc.crpack",
-      "versionCode": 3
+      "versionCode": 4
     },
     "xmb10p": {
-      "version": "3",
+      "version": "1.0.1",
       "file_name": "downloads/pastelglass-band10pro.crpack",
-      "versionCode": 3
+      "versionCode": 4
     },
     "xmb9p": {
-      "version": "3",
+      "version": "1.0.1",
       "file_name": "downloads/pastelglass-band9pro.crpack",
-      "versionCode": 3
+      "versionCode": 4
     }
   },
   "ext": {
+    "forceUpdate": {
+      "version": "1.0.1",
+      "strategy": "prompt",
+      "reason": "有点小问题修复了显示模糊以及日历有点丑的问题，更新不生效请重试或前往astrobox开发者交流群@links.来找我"
+    },
     "bundledResources": {
       "required": [
         {
